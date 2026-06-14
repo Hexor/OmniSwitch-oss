@@ -1,0 +1,231 @@
+{
+  "fill-specializations" : [
+    {
+      "value" : {
+        "linear-gradient" : [
+          "display-p3:0.96471,0.96078,0.96471,1.00000",
+          "display-p3:0.96471,0.96078,0.96471,1.00000"
+        ],
+        "orientation" : {
+          "start" : {
+            "x" : 0.5,
+            "y" : 0
+          },
+          "stop" : {
+            "x" : 0.5,
+            "y" : 0.7
+          }
+        }
+      }
+    },
+    {
+      "appearance" : "light",
+      "value" : {
+        "linear-gradient" : [
+          "display-p3:0.96471,0.96078,0.96471,1.00000",
+          "display-p3:0.96471,0.96078,0.96471,1.00000"
+        ],
+        "orientation" : {
+          "start" : {
+            "x" : 0.5,
+            "y" : 0
+          },
+          "stop" : {
+            "x" : 0.5,
+            "y" : 0.7
+          }
+        }
+      }
+    }
+  ],
+  "groups" : [
+    {
+      "blur-material" : null,
+      "layers" : [
+        {
+          "blend-mode" : "normal",
+          "fill" : {
+            "solid" : "srgb:0.75407,0.75409,0.75408,1.00000"
+          },
+          "glass" : false,
+          "image-name" : "名称未設定-3 2.png",
+          "name" : "名称未設定-3 2",
+          "position" : {
+            "scale" : 0.63,
+            "translation-in-points" : [
+              231.39484374999995,
+              295.6778863838267
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "srgb:0.75407,0.75409,0.75408,1.00000"
+          },
+          "glass" : false,
+          "image-name" : "名称未設定-3 2.png",
+          "name" : "名称未設定-3 2",
+          "position" : {
+            "scale" : 0.63,
+            "translation-in-points" : [
+              231.39484374999995,
+              411.2074620648259
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "srgb:0.75407,0.75409,0.75408,1.00000"
+          },
+          "glass" : false,
+          "image-name" : "名称未設定-3 2.png",
+          "name" : "名称未設定-3 2",
+          "position" : {
+            "scale" : 0.63,
+            "translation-in-points" : [
+              -234.31484374999997,
+              411.2074620648259
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "srgb:0.75407,0.75409,0.75408,1.00000"
+          },
+          "glass" : false,
+          "image-name" : "名称未設定-3 2.png",
+          "name" : "名称未設定-3 2",
+          "position" : {
+            "scale" : 0.63,
+            "translation-in-points" : [
+              -234.31484374999997,
+              295.6778863838267
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "srgb:0.83742,0.83744,0.83743,1.00000"
+          },
+          "image-name" : "名称未設定-2.png",
+          "name" : "名称未設定-2",
+          "position" : {
+            "scale" : 0.96,
+            "translation-in-points" : [
+              -5.314843749999966,
+              178.57639877468387
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "display-p3:0.78506,0.58722,0.96781,1.00000"
+          },
+          "glass" : false,
+          "image-name" : "名称未設定-1 2.png",
+          "name" : "名称未設定-1 2",
+          "position" : {
+            "scale" : 0.46,
+            "translation-in-points" : [
+              288.05484375000003,
+              -153.9453125
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "display-p3:0.95043,0.57824,0.26305,1.00000"
+          },
+          "glass" : false,
+          "image-name" : "名称未設定-1 2.png",
+          "name" : "名称未設定-1 2",
+          "position" : {
+            "scale" : 0.46,
+            "translation-in-points" : [
+              288.05484375000003,
+              71.65625
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "display-p3:0.93366,0.37182,0.65822,1.00000"
+          },
+          "glass" : false,
+          "image-name" : "名称未設定-1 2.png",
+          "name" : "名称未設定-1 2",
+          "position" : {
+            "scale" : 0.46,
+            "translation-in-points" : [
+              -1.8426562500000045,
+              71.65625
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "display-p3:0.23402,0.80620,0.62889,1.00000"
+          },
+          "glass" : false,
+          "image-name" : "名称未設定-1 2.png",
+          "name" : "名称未設定-1 2",
+          "position" : {
+            "scale" : 0.46,
+            "translation-in-points" : [
+              -295.81484375,
+              71.65625
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "display-p3:0.44105,0.72699,0.97074,1.00000"
+          },
+          "glass" : false,
+          "image-name" : "名称未設定-1 2.png",
+          "name" : "名称未設定-1 2",
+          "position" : {
+            "scale" : 0.46,
+            "translation-in-points" : [
+              -1.8426562500000045,
+              -153.9453125
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "display-p3:0.67236,0.67236,0.67285,1.00000"
+          },
+          "glass" : false,
+          "image-name" : "名称未設定-1 2.png",
+          "name" : "名称未設定-1 2",
+          "position" : {
+            "scale" : 0.46,
+            "translation-in-points" : [
+              -295.81484375,
+              -153.9453125
+            ]
+          }
+        }
+      ],
+      "position" : {
+        "scale" : 0.9,
+        "translation-in-points" : [
+          0.6607983356398108,
+          -72.48223521594048
+        ]
+      },
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : "shared"
+  }
+}

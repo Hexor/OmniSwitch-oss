@@ -1,0 +1,13 @@
+.DS_Store
+DerivedData/
+build/
+*.xcodeproj
+*.xcworkspace
+Supporting/Info.plist
+
+# 签名/公证凭据(Developer ID 证书 + App Store Connect API Key,含私钥),严禁入库
+cers/
+*.p8
+*.cer
+*.certSigningRequest
+*.p12

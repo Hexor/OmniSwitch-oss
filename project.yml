@@ -1,0 +1,51 @@
+name: OmniSwitch
+options:
+  bundleIdPrefix: com.cupsoda
+  deploymentTarget:
+    macOS: "15.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.1"
+    CURRENT_PROJECT_VERSION: "2"
+    DEVELOPMENT_TEAM: RQ5QED8A4G
+    CODE_SIGN_STYLE: Manual
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+  configs:
+    Debug:
+      CODE_SIGN_IDENTITY: "Apple Development"
+      ENABLE_HARDENED_RUNTIME: NO
+    Release:
+      CODE_SIGN_IDENTITY: "Developer ID Application"
+      ENABLE_HARDENED_RUNTIME: YES
+
+targets:
+  OmniSwitch:
+    type: application
+    platform: macOS
+    sources:
+      - Sources
+    info:
+      path: Supporting/Info.plist
+      properties:
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        LSUIElement: true                                  # 菜单栏 agent,无 Dock 图标
+        NSPrincipalClass: NSApplication
+        CFBundleIconName: AppIcon                           # 资源目录里的 App 图标(Finder/Get Info 显示)
+        CFBundleDisplayName: OmniSwitch
+        LSApplicationCategoryType: public.app-category.productivity
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.cupsoda.OmniSwitch
+        PRODUCT_NAME: OmniSwitch
+
+schemes:
+  OmniSwitch:
+    build:
+      targets:
+        OmniSwitch: all
+    run:
+      config: Debug
