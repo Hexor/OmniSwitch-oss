@@ -9,13 +9,15 @@
 [![Platform](https://img.shields.io/badge/platform-macOS%2015%2B-lightgrey.svg)](#requirements)
 [![Swift](https://img.shields.io/badge/Swift-5-orange.svg)](https://swift.org)
 
+**[⬇ Download](downloads/OmniSwitch-1.0.1.dmg) · [Buy a license](https://orbit-terminus.pages.dev/product?slug=omniswitch) · [Support](mailto:cupsoda@gmail.com)**
+
 </div>
 
 OmniSwitch is a **native macOS keyboard productivity tool**. Press one global hotkey to bring up a full-screen panel, then drill down to the exact window you want with **a letter and a number — no Enter key required**. The same panel doubles as a paste launcher for clipboard history, preset snippets, and quick links.
 
 It is built entirely with SwiftUI + AppKit, runs as a menu-bar agent, and is **not sandboxed** (it relies on Accessibility and ScreenCaptureKit to enumerate, match, and raise windows precisely).
 
-> **Dual-licensed.** OmniSwitch is free and open source under the **GPL-3.0**, and also available under a **commercial license** for proprietary use and as a paid, signed & notarized build (direct purchase / Setapp). See [Licensing](#license).
+> **Dual-licensed.** OmniSwitch is free and open source under the **GPL-3.0**, and also available under a **commercial license** for proprietary use and as a paid, signed & notarized build (direct purchase; Setapp coming soon). See [Licensing](#license).
 
 ## Highlights
 
@@ -37,7 +39,44 @@ It is built entirely with SwiftUI + AppKit, runs as a menu-bar agent, and is **n
 
 ## Screenshots
 
-> _Screenshots coming soon._ <!-- TODO: add docs/screenshots/*.png and embed here -->
+**App grid — press a letter to jump to an app**
+
+![OmniSwitch app grid](screenshots/01-app-grid.png)
+
+**Window grid — press a number to land on the exact window**
+
+![OmniSwitch window grid](screenshots/02-window-grid.png)
+
+**Clipboard history & snippets, in the same panel**
+
+![OmniSwitch clipboard and snippets](screenshots/03-clipboard.png)
+
+<details>
+<summary><b>More screenshots — settings &amp; menu bar</b></summary>
+
+<br>
+
+**General — hotkey, dock icon, permissions**
+
+![Settings: general](screenshots/setting-general-hotkey-dockicon-permissions.png)
+
+**Per-app shortcut letters**
+
+![Settings: app shortcuts](screenshots/setting-app-shortcut.png)
+
+**Snippets**
+
+![Settings: snippets](screenshots/setting-snippets.png)
+
+**Quick links**
+
+![Settings: links](screenshots/setting-link-tab.png)
+
+**Menu bar**
+
+![Menu bar](screenshots/top-menubar.png)
+
+</details>
 
 ## Requirements
 
@@ -49,8 +88,10 @@ These are macOS TCC permissions and must be granted by you in **System Settings 
 
 ## Install
 
-- **Pre-built, signed & notarized app** (recommended for most users): direct purchase or via [Setapp](https://setapp.com). See the [product page](https://orbit-terminus.pages.dev/product?slug=omniswitch). This is the commercially-licensed build.
-- **Build it yourself** from source under the GPL-3.0 — see below.
+- **Download the latest build** — signed & notarized, ready to run: [**OmniSwitch 1.0.1 (.dmg, 2.5 MB)**](downloads/OmniSwitch-1.0.1.dmg). Requires macOS 15+. Open the DMG and drag OmniSwitch into Applications.
+- **Buy a license** — support development and get the **commercial license** (use without GPL obligations): see the [product page](https://orbit-terminus.pages.dev/product?slug=omniswitch).
+- **Setapp** — _coming soon; not yet available._
+- **Build it yourself** from source under the GPL-3.0 — see [Building from source](#building-from-source) below.
 
 ## Building from source
 

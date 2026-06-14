@@ -28,7 +28,7 @@ A commercial license removes the GPL's copyleft obligations. You likely need one
 - redistribute the application under terms other than the GPL;
 - receive the **official pre-built, code-signed and notarized** application together with updates and support, without taking on GPL obligations yourself.
 
-The commercial editions distributed via **direct purchase** and **[Setapp](https://setapp.com)** are provided under this commercial license, not the GPL.
+The commercial editions distributed via **direct purchase** (and **[Setapp](https://setapp.com)**, coming soon) are provided under this commercial license, not the GPL.
 
 ## What the commercial license grants
 
